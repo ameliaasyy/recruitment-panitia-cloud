@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f4f6; color: #1f2937; }
+header { background: #1e3a8a; color: #fff; padding: 16px 24px; }
+header h1 { margin: 0; font-size: 1.3rem; }
+main { max-width: 1000px; margin: 20px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 18px;
+        box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+form, .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+input, select { padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; flex: 1 1 180px; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2563eb;
+         color: #fff; cursor: pointer; }
+button.danger { background: #dc2626; }
+button.score { background: #059669; }
+.table-wrap { overflow-x: auto; margin-top: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+.badge { padding: 3px 10px; border-radius: 12px; font-size: .8rem; color: #fff; }
+.Terdaftar { background: #6b7280; }
+.Lulus { background: #16a34a; }
+.Tidak { background: #dc2626; }
+.msg { min-height: 1.2em; margin: 8px 0 0; }
+.msg.error { color: #dc2626; }
+.msg.ok { color: #16a34a; }
+footer { text-align: center; padding: 16px; color: #6b7280; }

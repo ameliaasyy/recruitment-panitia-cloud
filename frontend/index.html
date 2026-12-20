@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rekrutmen Panitia Kampus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Rekrutmen &amp; Seleksi Panitia Kampus</h1></header>
+  <main>
+    <section class="card">
+      <h2>Daftar Calon Panitia</h2>
+      <form id="form">
+        <input id="name" placeholder="Nama lengkap" required>
+        <input id="nim" placeholder="NIM (angka)" required>
+        <select id="division" required></select>
+        <input id="portfolio" placeholder="https://link-portofolio" required>
+        <button type="submit">Daftar</button>
+      </form>
+      <p id="msg" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Daftar Kandidat</h2>
+      <div class="filters">
+        <select id="f-division"><option value="">Semua divisi</option></select>
+        <select id="f-status">
+          <option value="">Semua status</option>
+          <option>Terdaftar</option><option>Lulus</option><option>Tidak Lulus</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th>Nama</th><th>NIM</th><th>Divisi</th><th>Portofolio</th>
+            <th>Status</th><th>Skor</th><th>Aksi</th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>Dilayani oleh kontainer: <b id="served-by">-</b></footer>
+  <script src="app.js"></script>
+</body>
+</html>
