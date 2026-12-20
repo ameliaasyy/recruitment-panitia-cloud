@@ -9,7 +9,7 @@ Stack: Flask + SQLite (backend), Nginx (load balancer + frontend), Docker Compos
 |---|---|---|
 | Putri Amelia | 101012339391 | C: k6, Jenkins, dokumentasi |
 | Rivanda Abdillah | 101012330350 | A: Backend |
-| Faiz Fajri Kacaribu | 101012300318 B: Frontend + Infra |
+| Faiz Fajri Kacaribu | 101012300318 | B: Frontend + Infra |
 
 ## Cara Menjalankan
 
