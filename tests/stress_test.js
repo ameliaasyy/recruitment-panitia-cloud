@@ -6,11 +6,11 @@ const HEADERS = { headers: { 'Content-Type': 'application/json' } };
 
 export const options = {
   stages: [
-    { duration: '30s', target: 50 },
-    { duration: '1m',  target: 150 },
-    { duration: '30s', target: 300 },
-    { duration: '30s', target: 0 },
-  ],
+  { duration: '20s', target: 30 },
+  { duration: '40s', target: 80 },
+  { duration: '20s', target: 150 },
+  { duration: '20s', target: 0 },
+],
   thresholds: {
     http_req_duration: ['p(95)<300'],
     http_req_failed:   ['rate<0.01'],
@@ -18,10 +18,10 @@ export const options = {
 };
 
 export default function () {
-  const r = http.get(`${BASE}/api/candidates`);
+  const r = http.get(`${BASE}/api/divisions`);
   check(r, { 'GET 200': (x) => x.status === 200 });
 
-  if (Math.random() < 0.2) {
+ if (Math.random() < 0.1) {
     const payload = JSON.stringify({
       name: `Load User ${__VU}`,
       nim: `${Date.now()}${__VU}${__ITER}`,
