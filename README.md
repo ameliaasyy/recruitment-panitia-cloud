@@ -7,9 +7,9 @@ Stack: Flask + SQLite (backend), Nginx (load balancer + frontend), Docker Compos
 
 | Nama | NIM | Peran |
 |---|---|---|
-| Putri Amelia | [ISI NIM] | C: k6, Jenkins, dokumentasi |
-| [Nama A] | [NIM] | A: Backend |
-| [Nama B] | [NIM] | B: Frontend + Infra |
+| Putri Amelia | 101012339391 | C: k6, Jenkins, dokumentasi |
+| Rivanda Abdillah | 101012330350 | A: Backend |
+| Faiz Fajri Kacaribu | 101012 B: Frontend + Infra |
 
 ## Cara Menjalankan
 
