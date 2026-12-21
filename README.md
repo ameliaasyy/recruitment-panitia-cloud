@@ -22,7 +22,7 @@ Aplikasi web untuk pendaftaran dan seleksi panitia kampus. Kandidat mendaftar ke
 
 | Nama | NIM | Peran |
 |---|---|---|
-| Putri Amelia | 101012339391 | C: Load test k6, CI/CD Jenkins, dokumentasi |
+| Putri Amelia | 101012330301 | C: Load test k6, CI/CD Jenkins, dokumentasi |
 | Rivanda Abdillah | 101012330350 | A: Backend (API, database, workflow seleksi) |
 | Faiz Fajri Kacaribu | 101012300318 | B: Frontend dan infrastruktur (Nginx, Docker Compose) |
 
