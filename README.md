@@ -122,7 +122,8 @@ docker compose ps
 docker run --rm -i --network app-net -e BASE_URL=http://nginx -v ${PWD}/tests:/tests grafana/k6 run /tests/stress_test.js --summary-export=/tests/result_N.json
 ```
 
-> Tempel screenshot ringkasan k6 untuk 1, 2, dan 3 replika di sini.
+<img width="825" height="432" alt="image" src="https://github.com/user-attachments/assets/bc43ac6b-a65e-4222-b467-d3e2e4f699da" />
+
 
 ## CI/CD Jenkins
 
@@ -145,7 +146,8 @@ cloudflared tunnel --url http://localhost:8080
 
 Setiap push atau merge ke `main` memicu build otomatis (di Jenkins tertulis "Started by GitHub push"). URL tunnel berubah setiap tunnel dijalankan ulang, sehingga Payload URL webhook harus diperbarui.
 
-> Tempel screenshot: build hijau, Pipeline Overview, dan Recent Deliveries (200) di sini.
+<img width="554" height="406" alt="image" src="https://github.com/user-attachments/assets/dcc1eb38-b476-466d-b6eb-785f08226765" />
+
 
 ## Skenario Demo
 
